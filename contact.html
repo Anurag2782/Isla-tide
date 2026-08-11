@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plan a Trip — Isla &amp; Tide</title>
+<meta name="description" content="Start planning a slow coastal trip with Isla & Tide.">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header class="site">
+  <nav class="wrap">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 24 24"><path d="M2 18c2 2 4 2 6 0s4-2 6 0 4 2 6 0M2 12c2 2 4 2 6 0s4-2 6 0 4 2 6 0" fill="none" stroke="#0E3B36" stroke-width="1.6" stroke-linecap="round"/></svg>
+      Isla &amp; Tide
+    </a>
+    <ul>
+      <li><a href="journeys.html">Journeys</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" aria-current="page">Plan a Trip</a></li>
+    </ul>
+    <a class="nav-cta" href="contact.html">Plan a trip</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="#0E3B36" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+</header>
+
+<section class="page-header">
+  <div class="wrap">
+    <span class="eyebrow">Plan a trip</span>
+    <h1>Tell us the coast you're thinking about.</h1>
+    <p>A few details now saves a lot of back-and-forth later. Talia or Lior will follow up with real availability within a day.</p>
+  </div>
+</section>
+
+<section class="contact-section">
+  <div class="wrap">
+    <div class="contact-info">
+      <h2>Reach us directly</h2>
+      <p>Already know which route you want? Skip the form and email us the dates you're considering.</p>
+      <div class="info-block"><strong>Email</strong><a href="mailto:hello@islaandtide.example">hello@islaandtide.example</a></div>
+      <div class="info-block"><strong>Phone</strong><a href="tel:+10000000000">+1 (000) 000-0000</a></div>
+      <div class="info-block"><strong>Departures</strong><span>Harbor Row, Dock 3</span></div>
+      <div class="info-block"><strong>Next departure</strong><span>Salt Cay route — this Friday</span></div>
+    </div>
+
+    <div>
+      <form class="contact-form" novalidate>
+        <div class="form-fields">
+          <div class="form-row">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" required>
+            <div class="error-msg">Please enter your name.</div>
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+            <div class="error-msg">Please enter a valid email address.</div>
+          </div>
+          <div class="form-row">
+            <label for="route">Route you're interested in</label>
+            <select id="route" name="route">
+              <option value="salt-cay">Salt Cay (5 days)</option>
+              <option value="mira-bay">Mira Bay (4 days)</option>
+              <option value="windhollow">Windhollow Point (6 days)</option>
+              <option value="unsure">Not sure yet</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required placeholder="Travel dates, group size, anything else we should know..."></textarea>
+            <div class="error-msg">Let us know a bit about your trip.</div>
+          </div>
+          <button type="submit" class="btn-primary submit-btn">Send inquiry</button>
+        </div>
+        <div class="form-success">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#FAF3E3" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M8 12l3 3 5-6"/></svg>
+          <div>
+            <strong style="display:block; margin-bottom:4px;">Inquiry sent.</strong>
+            This is a front-end demo — no email is actually sent yet, but this is exactly how it'll feel once it's wired up.
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-links" style="border-top:1px solid var(--line); padding-top:36px;">
+      <div class="col"><strong>Studio</strong>Departures from Harbor Row, Dock 3</div>
+      <div class="col"><strong>Contact</strong><a href="mailto:hello@islaandtide.example">hello@islaandtide.example</a><br><a href="tel:+10000000000">+1 (000) 000-0000</a></div>
+      <div class="col"><strong>Next departure</strong>Salt Cay route — this Friday</div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>

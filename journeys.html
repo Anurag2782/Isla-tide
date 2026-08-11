@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Journeys — Isla &amp; Tide</title>
+<meta name="description" content="All current coastal routes from Isla & Tide — filter by trip length.">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header class="site">
+  <nav class="wrap">
+    <a class="brand" href="index.html">
+      <svg viewBox="0 0 24 24"><path d="M2 18c2 2 4 2 6 0s4-2 6 0 4 2 6 0M2 12c2 2 4 2 6 0s4-2 6 0 4 2 6 0" fill="none" stroke="#0E3B36" stroke-width="1.6" stroke-linecap="round"/></svg>
+      Isla &amp; Tide
+    </a>
+    <ul>
+      <li><a href="journeys.html" aria-current="page">Journeys</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Plan a Trip</a></li>
+    </ul>
+    <a class="nav-cta" href="contact.html">Plan a trip</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" fill="none" stroke="#0E3B36" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+</header>
+
+<section class="page-header">
+  <div class="wrap">
+    <span class="eyebrow">Journeys</span>
+    <h1>Six routes, all under a week.</h1>
+    <p>Every route is capped at four stops. Filter by length to find one that fits your calendar.</p>
+  </div>
+</section>
+
+<section class="journeys" style="border-top:none;">
+  <div class="wrap">
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All routes</button>
+      <button class="filter-btn" data-filter="short">3–4 days</button>
+      <button class="filter-btn" data-filter="medium">5 days</button>
+      <button class="filter-btn" data-filter="long">6+ days</button>
+    </div>
+    <p class="results-count">Showing 6 of 6 routes</p>
+
+    <div class="postcards">
+
+      <div class="postcard" data-type="medium">
+        <div class="art">
+          <svg viewBox="0 0 300 170" preserveAspectRatio="none">
+            <rect width="300" height="170" fill="#E8623D" opacity="0.12"/>
+            <path d="M0 120 C60 90 120 140 180 110 S 260 130 300 100 V170 H0 Z" fill="#0E3B36" opacity="0.85"/>
+            <circle cx="240" cy="45" r="22" fill="#E8A93B"/>
+          </svg>
+          <div class="stamp">5<br>DAYS</div>
+        </div>
+        <div class="body">
+          <div class="place-label">Southbound Route</div>
+          <h3>Salt Cay</h3>
+          <p>A one-street fishing village, low tin roofs, and a tide pool market that only runs at low water.</p>
+          <div class="price-tag">From $890 / person</div>
+        </div>
+      </div>
+
+      <div class="postcard" data-type="short">
+        <div class="art">
+          <svg viewBox="0 0 300 170" preserveAspectRatio="none">
+            <rect width="300" height="170" fill="#E8A93B" opacity="0.14"/>
+            <path d="M0 100 C80 130 160 80 240 110 S 300 90 300 90 V170 H0 Z" fill="#0E3B36" opacity="0.85"/>
+            <rect x="40" y="60" width="10" height="50" fill="#F2E4C9"/>
+            <rect x="60" y="45" width="10" height="65" fill="#F2E4C9"/>
+          </svg>
+          <div class="stamp">4<br>DAYS</div>
+        </div>
+        <div class="body">
+          <div class="place-label">Mid-Coast Route</div>
+          <h3>Mira Bay</h3>
+          <p>Mangrove channels by kayak at dawn, then an afternoon doing absolutely nothing on the pier.</p>
+          <div class="price-tag">From $740 / person</div>
+        </div>
+      </div>
+
+      <div class="postcard" data-type="long">
+        <div class="art">
+          <svg viewBox="0 0 300 170" preserveAspectRatio="none">
+            <rect width="300" height="170" fill="#0E3B36" opacity="0.1"/>
+            <path d="M0 130 C70 100 140 150 210 120 S 300 140 300 140 V170 H0 Z" fill="#E8623D" opacity="0.75"/>
+            <path d="M150 40 L160 90 L190 95 L150 130 L110 95 L140 90 Z" fill="#0E3B36" opacity="0.7"/>
+          </svg>
+          <div class="stamp">6<br>DAYS</div>
+        </div>
+        <div class="body">
+          <div class="place-label">Northbound Route</div>
+          <h3>Windhollow Point</h3>
+          <p>Cliffside trails, a lighthouse keeper who still keeps the log by hand, and cold-water swims.</p>
+          <div class="price-tag">From $1,180 / person</div>
+        </div>
+      </div>
+
+      <div class="postcard" data-type="short">
+        <div class="art">
+          <svg viewBox="0 0 300 170" preserveAspectRatio="none">
+            <rect width="300" height="170" fill="#0E3B36" opacity="0.14"/>
+            <path d="M0 110 C60 140 130 90 190 115 S 280 95 300 110 V170 H0 Z" fill="#E8A93B" opacity="0.6"/>
+            <circle cx="70" cy="50" r="16" fill="#0E3B36" opacity="0.7"/>
+          </svg>
+          <div class="stamp">3<br>DAYS</div>
+        </div>
+        <div class="body">
+          <div class="place-label">Quick Escape</div>
+          <h3>Hollow Reef</h3>
+          <p>A weekend-length loop for first-timers — one reef dive, one beach day, one very long dinner.</p>
+          <div class="price-tag">From $520 / person</div>
+        </div>
+      </div>
+
+      <div class="postcard" data-type="medium">
+        <div class="art">
+          <svg viewBox="0 0 300 170" preserveAspectRatio="none">
+            <rect width="300" height="170" fill="#E8623D" opacity="0.1"/>
+            <path d="M0 115 C90 85 170 145 260 110 S 300 120 300 120 V170 H0 Z" fill="#0E3B36" opacity="0.8"/>
+            <path d="M230 40 L260 90 L200 90 Z" fill="#E8A93B"/>
+          </svg>
+          <div class="stamp">5<br>DAYS</div>
+        </div>
+        <div class="body">
+          <div class="place-label">Inland Detour</div>
+          <h3>Cedar Point Delta</h3>
+          <p>Where the coast meets the river — one stop is entirely by canoe, camping on a sandbar overnight.</p>
+          <div class="price-tag">From $960 / person</div>
+        </div>
+      </div>
+
+      <div class="postcard" data-type="long">
+        <div class="art">
+          <svg viewBox="0 0 300 170" preserveAspectRatio="none">
+            <rect width="300" height="170" fill="#E8A93B" opacity="0.16"/>
+            <path d="M0 100 C70 70 150 130 220 100 S 300 80 300 80 V170 H0 Z" fill="#0E3B36" opacity="0.85"/>
+            <rect x="120" y="55" width="60" height="35" fill="#F2E4C9" opacity="0.9"/>
+          </svg>
+          <div class="stamp">7<br>DAYS</div>
+        </div>
+        <div class="body">
+          <div class="place-label">Full Coast Route</div>
+          <h3>The Long Shore</h3>
+          <p>All four of our northern stops in one trip, for people who've already done the shorter routes.</p>
+          <div class="price-tag">From $1,640 / person</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cta-block">
+      <h2>Not sure which route fits?</h2>
+      <div><a class="btn-primary" href="contact.html">Tell us your dates</a></div>
+    </div>
+    <div class="foot-links">
+      <div class="col"><strong>Studio</strong>Departures from Harbor Row, Dock 3</div>
+      <div class="col"><strong>Contact</strong><a href="mailto:hello@islaandtide.example">hello@islaandtide.example</a><br><a href="tel:+10000000000">+1 (000) 000-0000</a></div>
+      <div class="col"><strong>Next departure</strong>Salt Cay route — this Friday</div>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
